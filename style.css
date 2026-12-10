@@ -1,0 +1,195 @@
+/* Configurações gerais */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3ebdd;
+  color: #2d2420;
+  font-family: "Lora", Georgia, serif;
+  line-height: 1.6;
+}
+
+main {
+  width: 90%;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+/* Cabeçalho */
+header {
+  text-align: center;
+  padding: 55px 0 35px;
+}
+
+.data,
+.subtitulo,
+.instrucao {
+  color: #7a6a5f;
+}
+
+.data {
+  font-size: 13px;
+}
+
+h1,
+h2,
+.assinatura,
+.texto-envelope,
+.foto summary span,
+footer {
+  font-family: "Caveat", cursive;
+}
+
+h1 {
+  color: #c4402b;
+  font-size: 48px;
+  margin: 8px 0;
+}
+
+section {
+  margin: 45px 0;
+}
+
+h2 {
+  color: #c4402b;
+  font-size: 34px;
+  margin-bottom: 5px;
+}
+
+/* Cartinha */
+.carta {
+  max-width: 430px;
+  margin: 20px auto;
+}
+
+.carta summary {
+  min-height: 180px;
+  background: #e6d6b8;
+  border: 1px solid #d4c19e;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  list-style: none;
+  box-shadow: 0 5px 14px rgba(60, 40, 20, 0.15);
+}
+
+.carta summary::-webkit-details-marker {
+  display: none;
+}
+
+.selo {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #c4402b;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Caveat", cursive;
+  font-size: 25px;
+}
+
+.texto-envelope {
+  margin-top: 12px;
+  font-size: 22px;
+}
+
+.papel {
+  background: #fffaf0;
+  padding: 25px;
+  margin-top: 12px;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(60, 40, 20, 0.12);
+}
+
+.assinatura {
+  color: #c4402b;
+  font-size: 27px;
+  text-align: right;
+}
+
+/* Galeria de fotos */
+.fotos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-top: 22px;
+}
+
+.foto {
+  background: #fffaf0;
+  padding: 9px 9px 12px;
+  box-shadow: 0 4px 12px rgba(60, 40, 20, 0.15);
+  align-self: start;
+}
+
+.foto summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.foto summary::-webkit-details-marker {
+  display: none;
+}
+
+.foto img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.foto summary span {
+  display: block;
+  text-align: center;
+  padding: 9px 2px 0;
+  font-size: 22px;
+}
+
+.foto p {
+  border-top: 1px solid #e6d9c6;
+  padding: 10px 4px 0;
+  margin: 8px 0 0;
+  font-size: 14px;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  color: #7a6a5f;
+  padding: 30px 0 50px;
+  font-size: 23px;
+}
+
+/* Celular */
+@media (max-width: 480px) {
+  main {
+    width: 88%;
+  }
+
+  h1 {
+    font-size: 42px;
+  }
+
+  .fotos {
+    gap: 14px;
+  }
+
+  .foto {
+    padding: 7px 7px 10px;
+  }
+
+  .foto summary span {
+    font-size: 19px;
+  }
+
+  .papel {
+    padding: 19px;
+  }
+}
